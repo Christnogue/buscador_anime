@@ -1,2 +1,2 @@
 # buscador_anime
-buscador web, de anime por suy nombre
+buscador web, de anime por su nombre
